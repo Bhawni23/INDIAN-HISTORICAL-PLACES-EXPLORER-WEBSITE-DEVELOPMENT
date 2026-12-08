@@ -1,0 +1,46 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<historicalPlaces>
+
+    <place>
+        <name>Taj Mahal</name>
+        <type>Monument</type>
+        <location>Agra, Uttar Pradesh</location>
+        <builtBy>Shah Jahan</builtBy>
+        <period>17th Century</period>
+    </place>
+
+    <place>
+        <name>Red Fort</name>
+        <type>Fort</type>
+        <location>Delhi</location>
+        <builtBy>Shah Jahan</builtBy>
+        <period>17th Century</period>
+    </place>
+
+    <place>
+        <name>Qutub Minar</name>
+        <type>Monument</type>
+        <location>Delhi</location>
+        <builtBy>Qutb-ud-din Aibak and later rulers</builtBy>
+        <period>12th Century</period>
+    </place>
+
+    <place>
+        <name>Mysore Palace</name>
+        <type>Historical Building</type>
+        <location>Mysuru, Karnataka</location>
+        <builtBy>Wadiyar Dynasty</builtBy>
+        <period>20th Century</period>
+    </place>
+
+    <place>
+        <name>Hampi</name>
+        <type>Historical Site</type>
+        <location>Karnataka</location>
+        <builtBy>Vijayanagara Rulers</builtBy>
+        <period>14th Century</period>
+    </place>
+
+</historicalPlaces>
